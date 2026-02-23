@@ -1,0 +1,4 @@
+interface:
+  display_name: "README/Wiki Sync"
+  short_description: "Sync README and wiki docs from commit-based code changes."
+  default_prompt: "Use $sync-readme-wiki to sync README and wiki docs from a specific git commit."
